@@ -1,0 +1,133 @@
+[
+  {
+    "id": "rt-01",
+    "prompt": "帮我调研一下 MCP 在企业落地的主要安全风险，给个带引用的结论。",
+    "should_trigger": true,
+    "reason": "调研起手式＋多源带引用"
+  },
+  {
+    "id": "rt-02",
+    "prompt": "做个宠物经济的行业分析，我要知道格局、头部公司和还有没有进场机会。",
+    "should_trigger": true,
+    "expected_domain": "market-competitor",
+    "reason": "行业分析起手式"
+  },
+  {
+    "id": "rt-03",
+    "prompt": "低空经济这个赛道值不值得进？要有依据，也要有反面证据。",
+    "should_trigger": true,
+    "expected_mode": "brief",
+    "reason": "赛道＋值不值得做＋要求反证"
+  },
+  {
+    "id": "rt-04",
+    "prompt": "对比一下主流向量数据库的选型，给个有依据的简短结论就行，不用长报告。",
+    "should_trigger": true,
+    "expected_mode": "brief",
+    "expected_domain": "software-tech",
+    "reason": "选型＋明确短→brief"
+  },
+  {
+    "id": "rt-05",
+    "prompt": "帮我做个竞品研究：对比 5 家客服 AI 厂商的定位、能力、定价、局限。",
+    "should_trigger": true,
+    "expected_domain": "market-competitor",
+    "reason": "竞品研究"
+  },
+  {
+    "id": "rt-06",
+    "prompt": "写一份 AI 编程工具市场的完整综述报告，要有来源、局限性和决策建议。",
+    "should_trigger": true,
+    "expected_mode": "full",
+    "reason": "综述报告→full report"
+  },
+  {
+    "id": "rt-07",
+    "prompt": "梳理一下今年生成式 AI 内容标识相关的监管政策，要有出处。",
+    "should_trigger": true,
+    "reason": "政策梳理＋出处要求"
+  },
+  {
+    "id": "rt-08",
+    "prompt": "我想转行做微短剧行业，先帮我摸清这个行业靠不靠谱、岗位长什么样。",
+    "should_trigger": true,
+    "expected_domain": "film-tv",
+    "reason": "入行＋行业摸底"
+  },
+  {
+    "id": "rt-09",
+    "prompt": "接着上次 MCP 安全调研再补一轮，只看最近三个月的新漏洞和防护实践。",
+    "should_trigger": true,
+    "expected_mode": "delta",
+    "reason": "续轮→delta"
+  },
+  {
+    "id": "rt-10",
+    "prompt": "do a research memo on whether on-device speech models are ready for production, with citations",
+    "should_trigger": true,
+    "expected_mode": "brief",
+    "reason": "英文 research memo 起手式"
+  },
+  {
+    "id": "rt-11",
+    "prompt": "MCP 是什么？一句话说清楚。",
+    "should_trigger": false,
+    "reason": "快速定义问答"
+  },
+  {
+    "id": "rt-12",
+    "prompt": "把我刚发给你的这篇文章总结成 5 句话。",
+    "should_trigger": false,
+    "reason": "单篇提供材料摘要"
+  },
+  {
+    "id": "rt-13",
+    "prompt": "给我一个关于 WebRTC 的简短解释，不用查资料。",
+    "should_trigger": false,
+    "reason": "明确不需查资料的短答案"
+  },
+  {
+    "id": "rt-14",
+    "prompt": "列一下 Stripe 的主要产品线。",
+    "should_trigger": false,
+    "reason": "简单罗列查询"
+  },
+  {
+    "id": "rt-15",
+    "prompt": "帮我写一个调研开题计划，先别开始调研。",
+    "should_trigger": false,
+    "reason": "plan-only，明确暂缓执行"
+  },
+  {
+    "id": "rt-16",
+    "prompt": "快速比较一下 Supabase 和 Firebase，6 句话以内说清差别。",
+    "should_trigger": false,
+    "reason": "一两眼可答的短比较（弱信号场景可直接快答）"
+  },
+  {
+    "id": "rt-17",
+    "prompt": "帮我写一篇介绍 RAG 技术的公众号文章。",
+    "should_trigger": false,
+    "reason": "内容创作任务，非调研产物"
+  },
+  {
+    "id": "rt-18",
+    "prompt": "把上次的调研结论做成一组信息图。",
+    "should_trigger": false,
+    "reason": "已有结论的可视化，不重开调研"
+  },
+  {
+    "id": "rt-19",
+    "prompt": "智谱这家公司怎么样？",
+    "should_trigger": false,
+    "weak_signal": true,
+    "reason": "弱信号：单一公司先澄清目的（工商/股票/竞品角度流程不同），澄清后可转调研"
+  },
+  {
+    "id": "rt-20",
+    "prompt": "2025 年中国微短剧市场规模是多少？一个数就行。",
+    "should_trigger": false,
+    "weak_signal": true,
+    "reason": "弱信号：只要一个数字→快答＋标来源与口径即可，不启动全流程"
+  }
+]

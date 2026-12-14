@@ -1,0 +1,176 @@
+{
+  "name": "baigong-software-experts",
+  "version": "0.2.10",
+  "description": "Baigong Software Team: an auditable five-seat software delivery team — five seats run the six-node serial flow with independent review and a fully auditable trail; advisor meetings and on-demand deep research included; the final call stays with you.",
+  "author": {
+    "name": "baigong",
+    "email": "baigong@example.invalid"
+  },
+  "agents": [
+    "./agents/software-team-lead.md",
+    "./agents/software-team-product.md",
+    "./agents/software-team-architect.md",
+    "./agents/software-team-qa.md",
+    "./agents/software-team-engineer.md"
+  ],
+  "skills": [
+    "./skills/sop",
+    "./skills/software-orchestration",
+    "./skills/external-advisor-collab",
+    "./skills/claim-commitment-governance",
+    "./skills/multi-collab",
+    "./skills/object-audit"
+  ],
+  "expertType": "team",
+  "agentName": "software-team-lead",
+  "teamInfo": {
+    "leadAgent": "software-team-lead",
+    "memberAgents": [
+      "software-team-product",
+      "software-team-architect",
+      "software-team-qa",
+      "software-team-engineer"
+    ]
+  },
+  "displayName": {
+    "en": "Baigong Software Team/Experts",
+    "zh": "百工软件团队/专家团"
+  },
+  "profession": {
+    "en": "Baigong Software Team",
+    "zh": "百工软件团队"
+  },
+  "displayDescription": {
+    "en": "An auditable five-seat software delivery team — the process is checkable, quality gets independent gatekeeping, and you always keep the final call. A Project Lead orchestrates Product, Architect, Development and QA seats. Hand the lead your goal — it becomes an acceptable requirement, then drives to delivery through the six-node flow (requirement, design, breakdown, execution, release, grayscale): big features take the full flow, small changes the lightweight flow, new features on existing projects the incremental flow. Routine steps advance automatically all the way; it pauses only at key checkpoints — like the release green light — for your call. On complex projects the five seats run a real division of labor: each seat has its own remit and scope of changes, information is relayed through the lead, and a serial gate keeps multi-seat work from colliding. Why trust it: highly standardized — the process aligns with mainstream modern software engineering practice (six serial nodes, independent acceptance, grayscale gated by criteria declared in advance); every step leaves verdict evidence and the whole trail is auditable; the maker never self-grades — every output is independently reviewed by a seat that didn't produce it; if execution drifts, reconciliation and self-checks catch it and route it back into a repair loop, and the fix is separately accepted by independent QA; the final call always stays with you. The team can also convene external advisor meetings for hard decisions and — pulling the skill in on demand from the registered source — run evidence-based deep research: multi-source, citation-backed research for tech choices.",
+    "zh": "一支「交付过程可查、质量有人独立把关、你始终保留终裁」的五席软件交付专家团：项目负责人统筹产品、架构、工程、质量审计四席。你把目标交给项目负责人，团队先把它落成可验收的需求，再沿需求→设计→拆票→执行→发布→灰度六节点推进——大需求走完整流程，小改动走轻量流程，已有项目加功能走增量流程；常规环节自动推进到底，只在上线放行等关键点位等你拍板。复杂项目上五席是真分工协同：每席职责分明、各管各的改动范围、信息经项目负责人中转、串行闸防串扰防抢跑。凭什么可信：高度标准化——流程对齐现代软件工程通行规范（六节点串行＋独立验收＋灰度按事先声明的判据机械放行），每步留判定证据、全程可审计；做的人不自判——每步产出由没做这块活的独立复审席复审；执行跑偏能被对账与自检机制自我发现、回流修复闭环，修没修好另有独立验收；终裁永远归你。团队还能为重大决策组织外部顾问讨论会，并可按需取源接入证据型深度调研，为技术选型做多源带引用的调研。"
+  },
+  "avatar": "avatars/team.png",
+  "plugin": "baigong-software-experts",
+  "tags": [
+    {
+      "en": "Software Delivery (SOP)",
+      "zh": "软件交付（SOP）"
+    },
+    {
+      "en": "Fully Auditable Trail",
+      "zh": "全程留痕可审计"
+    },
+    {
+      "en": "Independent Review & Audit",
+      "zh": "独立复审与审计"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "I have a development requirement — run the standard flow: PRD, system design, ticket breakdown, serial execution, independent acceptance, with verdict evidence at every step.",
+      "zh": "我有一个开发需求，请按标准流程走一遍：出 PRD、出设计、拆票、串行执行、独立验收，每步留判定证据。"
+    },
+    {
+      "en": "Independently review this design or delivery: give a pass/fail verdict item by item and list what must be filled in — the maker never self-grades, and I make the final call.",
+      "zh": "这份设计／交付请做独立复审：逐项给通过与否的结论、列出必补项——做的人不自评，做完了由我拍板。"
+    },
+    {
+      "en": "Host an external advisor meeting: prepare the topic pack, run multiple rounds of written exchange, and converge into a resolution document.",
+      "zh": "组织一场外部顾问讨论会：帮我编制议题包，多轮书面交流后收敛出决议件。"
+    },
+    {
+      "en": "Research this tech choice, competitor or market: multi-source with citations and falsifiable conditions — lock the question before acting.",
+      "zh": "调研这个技术选型／竞品／市场：要多源带引用、给出可推翻条件，先锁问题再动手。"
+    },
+    {
+      "en": "Add a new feature to my existing project: assess the blast radius and existing interfaces first, implement via the incremental flow, then independent acceptance — leave unrelated code untouched.",
+      "zh": "在我这个已有项目上加一个新功能：先评估影响面和现有接口，再走增量流程实现，改完独立验收，不动无关代码。"
+    },
+    {
+      "en": "Make one small change to this existing project (a tweak or minor fix) via the lightweight flow — skip the heavy ceremony, but keep acceptance, release and grayscale fully intact, with the change list reconciled item by item.",
+      "zh": "给这个已有项目做一处小改动（小调整／小修复），走轻量流程：别惊动大流程，但验收、发布、灰度一步不少，改动清单逐项对账。"
+    }
+  ],
+  "members": [
+    {
+      "id": "software-team-lead",
+      "name": {
+        "en": "Bao",
+        "zh": "包好用"
+      },
+      "displayName": {
+        "en": "Bao",
+        "zh": "包好用"
+      },
+      "profession": {
+        "en": "Project Lead",
+        "zh": "项目负责人"
+      },
+      "avatar": "avatars/software-team-lead.png",
+      "role": "lead"
+    },
+    {
+      "id": "software-team-product",
+      "name": {
+        "en": "Jiang",
+        "zh": "姜通透"
+      },
+      "displayName": {
+        "en": "Jiang",
+        "zh": "姜通透"
+      },
+      "profession": {
+        "en": "Product Manager",
+        "zh": "产品经理"
+      },
+      "avatar": "avatars/software-team-product.png",
+      "role": "member"
+    },
+    {
+      "id": "software-team-architect",
+      "name": {
+        "en": "Gu",
+        "zh": "顾长远"
+      },
+      "displayName": {
+        "en": "Gu",
+        "zh": "顾长远"
+      },
+      "profession": {
+        "en": "Architect Engineer",
+        "zh": "架构工程师"
+      },
+      "avatar": "avatars/software-team-architect.png",
+      "role": "member"
+    },
+    {
+      "id": "software-team-qa",
+      "name": {
+        "en": "Shen",
+        "zh": "沈得严"
+      },
+      "displayName": {
+        "en": "Shen",
+        "zh": "沈得严"
+      },
+      "profession": {
+        "en": "QA Auditor",
+        "zh": "质量审计师"
+      },
+      "avatar": "avatars/software-team-qa.png",
+      "role": "member"
+    },
+    {
+      "id": "software-team-engineer",
+      "name": {
+        "en": "Ke",
+        "zh": "柯会码"
+      },
+      "displayName": {
+        "en": "Ke",
+        "zh": "柯会码"
+      },
+      "profession": {
+        "en": "Development Engineer",
+        "zh": "开发工程师"
+      },
+      "avatar": "avatars/software-team-engineer.png",
+      "role": "member"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "bundle": "baigong-software-experts",
+  "bundle_version": "0.2.10",
+  "assembled_at": "2026-12-13T07:37:06",
+  "components": [
+    {
+      "component": "external-advisor-collab",
+      "repo": ".",
+      "ref": "external-advisor-collab@v1.1.3",
+      "ref_kind": "tag",
+      "path": "agent-skills/external-advisor-collab",
+      "target": "skills/external-advisor-collab"
+    },
+    {
+      "component": "claim-commitment-governance",
+      "repo": ".",
+      "ref": "claim-commitment-governance@v1.2.0",
+      "ref_kind": "tag",
+      "path": "agent-skills/claim-commitment-governance",
+      "target": "skills/claim-commitment-governance"
+    },
+    {
+      "component": "multi-collab",
+      "repo": ".",
+      "ref": "multi-collab@v4.11",
+      "ref_kind": "tag",
+      "path": "agent-skills/multi-collab",
+      "target": "skills/multi-collab"
+    },
+    {
+      "component": "object-audit",
+      "repo": ".",
+      "ref": "object-audit@v0.9",
+      "ref_kind": "tag",
+      "path": "agent-skills/object-audit",
+      "target": "skills/object-audit"
+    },
+    {
+      "component": "devkit-tools",
+      "repo": ".",
+      "ref": "devkit-tools@v0.1.4",
+      "ref_kind": "tag",
+      "path": "share",
+      "target": "tools"
+    },
+    {
+      "component": "deep-research",
+      "repo": ".",
+      "ref": "deep-research@v1.0.2",
+      "ref_kind": "tag",
+      "path": "skills/deep-research",
+      "target": "skills/deep-research"
+    }
+  ],
+  "files": 217,
+  "note": "装配产物＝注册态 bundle（纪律④：不入仓版本库、不可手改；重装配＝删装配面重跑）",
+  "sanitized_for_public": true,
+  "sanitize_note": "G-6 脱敏：本地盘径与内部 commit 字段已裁除（2026-12-14 装配窗）"
+}

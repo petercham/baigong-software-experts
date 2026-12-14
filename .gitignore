@@ -1,0 +1,79 @@
+# ============================================================
+# .gitignore · SWB-B5 全量重写（两制：入库面／排除面）
+# 真源＝.scratch/tickets/2026-11-03-SWB-B5-closure-gitignore-readme-ticket.md（8f5efa9）
+#      ＋ rev2 定点增补 …-ticket-rev2.md（cccc0b7·冲突以 rev2 为准）
+# 旧行全废重立（重写非誊写＝创作类·誊写禁令 f5a0d96 辖域外自察）；
+# 新旧条款映射表＝B5 回执附页（防防护静默丢失·逐条 check-ignore 双向验证）。
+# ============================================================
+# 治理原则（2026-10-22 皮总拍·按研究裁决执行·随迁）：
+# 「是否进 git」由本文件显式声明，不由目录名前缀表达（`.` 前缀只影响 ls/rg 可见性，git 不认）。
+# 分区键＝性质：判词/裁决/史实锚进 git；过程流水/证据/临时不进。
+
+# ── 制①：入库面（史实锚·默认不 ignore·无需正向声明）──────────────
+# 各项目 .collab/{decisions,audits,receipts,board,research}/＋项目 docs/＋项目 .scratch/tickets/
+# ＋交付面（agent-experts/ agent-skills/ softwares/ 项目壳）＋仓根 README＋tools/
+# ＝不列入本文件排除面即默认入库；负向防御条款见制②尾。
+
+# ── 制②：排除面（过程流水／证据／运行时／第三方快照·不进 git）────
+# 任意层级（嵌套项目）.collab 运行流水桶（B1 过渡增补形态转正·旧 L59–L65 承接）
+/**/.collab/refs/
+/**/.collab/evidence/
+/**/.collab/inbox/
+/**/.collab/process/
+/**/.collab/dispatch/
+/**/.collab/backup/
+/**/.collab/tmp-*.txt
+
+# 仓根层级运行流水面显式防护行（rev2 补丁一 A2-补1·B5 新增）
+# 依据：run-gates EVIDENCE_DIR 现仍写仓根 $ROOT/.collab/evidence/gates（B4 未改）；
+# 旧仓根行（原 L6/L9/L17/L24/L27/L30/L33）退役后由本组 `/`-锚定行同批顶替。
+/.collab/evidence/
+/.collab/refs/
+/.collab/inbox/
+/.collab/process/
+/.collab/dispatch/
+/.collab/backup/
+/.collab/tmp-*.txt
+
+# 负向防御条款（旧 L13 `!.collab/research/` 先例换代·防御性声明）：
+# 史实锚 research 桶永不被将来广域排除静默吞掉；
+# 仓根 .collab/research/＝era 留置面暂住位（ESC1 移交前不入库排除·注记行）。
+!/**/.collab/research/
+!/.collab/research/
+
+# 第三方外部快照三桶（rev2 补丁一 A2-补2·旧 L37–L39 先例随迁仓根留置位；
+# ESC1 先于本票执行则随 era 留置面去向重算——实测 ESC1 未执行·仓根行在位维持）
+# 实体已于 2026-10-27 移出至本地归档区 reference-2026-10-24\；来源索引件 REFERENCE-SOURCES.md 入库。
+/.collab/research/reference-2026-10-24/video-teams/
+/.collab/research/reference-2026-10-24/official-cos/
+/.collab/research/reference-2026-10-24/summoned-2026-10-24/
+
+# 配套负向规则（旧 L42–L44 先例随迁·判词依据部分仍入库）
+!/.collab/research/reference-2026-10-24/
+!/.collab/research/reference-2026-10-24/.discussion/
+!/.collab/research/reference-2026-10-24/REFERENCE-SOURCES.md
+
+# ── .scratch 族（制②补充·SWB-SCRATCHG·决策者 2026-11-10 裁定：.scratch 不进 git 定义在 .gitignore）──
+# 临时开发调试落位区整体排除；唯一豁免＝票面桶 .scratch/tickets/（票面真源落位·裁定 f135855 体例承接）。
+# 体例承制②「嵌套桶级＋仓根显式」双形态配对；机理＝忽略只管未跟踪可见性，已跟踪件扫描行为零变。
+/**/.scratch/*
+/.scratch/*
+!/**/.scratch/tickets/
+!/**/.scratch/tickets/**
+!/.scratch/tickets/
+!/.scratch/tickets/**
+# ── 系统杂物／工具产物（旧 L47–L56 随迁）────────────────────────
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 会话工具产物（裁-24 遗留②·批 17 验收 7 收入）
+.workbuddy/
+
+# Python 字节码缓存（编译检查产物）
+__pycache__/
+*.pyc
+# 宿主媒体边车（WorkBuddy 预览/画布元数据伴随文件＝工具产物非史实锚＝MC-BUCKET 桶面卫生案型收口）
+*.miora
+# 仓根 agent-skills 预览消费面（SWB-BG-06·ITER-E）：DEP 装配预览工作区＝非跟踪面（tracked 零枚现跑在册）；
+/agent-skills/
