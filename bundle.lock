@@ -1,0 +1,90 @@
+{
+  "lock_version": 1,
+  "bundle": {
+    "name": "baigong-software-experts",
+    "version": "0.2.10",
+    "repo": ".",
+    "path": ".",
+    "note": "bundle 本体版本行（semver·每变必 bump＝纪律①；版本值与 .codebuddy-plugin/plugin.json 的 version 同源，装配步不注入版本号＝纪律④产物不可手改）。沿革：0.1.30→0.1.31＝合并批升号（裁定登记 2026-11-07·案 a）＝自 0.1.30 转正以来 PROJINIT／SEMGV／模板线／SCRATCHCFG／DEBTCLN 五批次增量合并重装；devkit-tools 组件自此批起首挂载进装配面；docs/PRODUCT.md 与 docs/ARCHITECTURE.md 与 docs/adr/ 系 assembly_exclude 裁出非缺失；沿革：0.1.31→0.1.32＝ITER W1／W2 全批真源改动收口重装（ITER-W3 装配本地部署 DEP0132 票·2026-11-19·随票级放行登记 2026-11-19-ITER-W3-票级放行登记-v1 件号具名·J-1 采甲方生效）；沿革：0.1.32→0.1.33＝ITER-W4 账本瘦身装配改造（2026-11-19·随票级放行登记 2026-11-19-ITER-W4-票级放行登记-v1 件号具名·J-2 采甲方生效＝公共技能族真源归主根公共账·装配线改指三级上溯主根侧＋multi-collab／object-audit 两组件补装配线）；沿革：0.1.33→0.1.34＝ITER-W5 装配执行 DEP0132 段①②（2026-11-20·随票级放行登记 2026-11-20-ITER-W5-票级放行登记-v1 件号具名·纪律①再 bump＝ref 补钉兑现具名两枚＝multi-collab／object-audit 两组件行 ref 槽悬置标记置换实钉 tag）；沿革：0.1.34→0.1.35＝四公共组件行解绑主根（repo 三级上溯→\".\" 同仓取源·2026-11-20·皮总裁定链「一直不就是让你解」在册＝真源口径勘正非新裁·纪律① bump·四组件行 note 同笔追加解绑沿革·两 plugin.json 同源随 bump）；沿革：0.1.35→0.1.36＝ITER E／F／G／H 四票增量合并升号（2026-11-21·DEP 装配窗统筹·皮总 19:31 明示「装配一版」授权·批至段②预览止沿 W5 先例＝E＝sparse 根治＋反摊平条款＋收编归账／F＝工序链轻量化四件＝预检闸 share/preflight-ticket.py 新建＋机检单席化＋放行并笔＋收口并笔／G＝PF-4① 放宽＋selftest 11→13／H＝roster 臂全角随正＋四元组死口径入册＝四票收口笔 d8f89291／f6cbb4d2／b5a453b0／248a4a48 具名在册·纪律① bump·两 plugin.json 同源随 bump）；沿革：0.1.36→0.1.37＝ITER J／K／A／D／BE／C／H 七票增量合并（开窗笔 d6d79501 在册＝note 槽沿革当时未随 append＝本窗对账补登＝登记保真案型随登）；沿革：0.1.37→0.1.38＝冻结净面换代 18ab1739＋devkit-tools@v0.1.1 取源换代笔 4e851a08（收口登记 2026-11-25 DEP 件在册＝note 槽沿革同缺＝补登同上）；沿革：0.1.38→0.2.0＝自处理层七工单 T-S1／T-S2／T-S3／J-1／T-S4／T-R2／T-R1 增量合并升号（2026-11-26·DEP 0.2.0 装配窗·皮总 11:43 明示「那先赶紧装配一版吧！我建议这版按 0.2.0 算，你看是否合理？本次迭代是否相对比较重大？」逐字在册＝minor 升档＝决策者提议＋主理人同意判据三条在册＝宣称降级对外契约变化＋对账触发臂常驻＋工序链条文变化＝批至段②预览止沿 0.1.36／0.1.37／0.1.38 先例＝T-R2 随登②「下次装配窗必含」攒批截止义务本窗兑现＝两 README 两 plugin.json 描述面全量账本宣称随 bump 同笔降级＝LEDGERCLAIM §十七 目 3 闭集射程）；沿革：0.2.0→0.2.5＝RN-REGNAME 注册面身份名统一笔预 bump（9a8d943a＝三同源版本行同笔）＋AVATAR 装载 0.2.3／0.2.4（12cd5a9a／5beb6c0e）＝note 槽沿革当时未随 append＝登记保真案型沿 0.1.36／0.1.37 先例本窗补登；0.2.5 装配窗（DEP-025·2026-12-02·D-22 批准在册）＝UXD-CRAFT 判据面＋UXD-MOUNT 挂载行＋W3-BATCH 条款面＋T4-2A 规则面四件合并升号＝SKILL 两行 bump 随窗（sop 1.0.5／orchestration 1.1.8）；0.2.5→0.2.6＝DEP-LOCKPIN 组件补钉 deep-research@v1.0.2（D-28② 退路项·P1 依赖一兑现·只锁钉不触内容）；0.2.6→0.2.7＝DEP 装配窗（2026-12-05）＝W2／W3／W4／T1／M1／M2／N1／P1／K1／GPROBE／W5 十批增量合并升号；沿革：0.2.7 恒等＝零 bump 身份名置换笔＝升版归合并装配窗＝D-43 在册沿革：0.2.7→0.2.8＝DEP 装配窗（2026-12-08）＝W6C-01／W7-BATCH-01／W8-BATCH-01 三批增量合并升号＝W7＝同席在飞机械闸上岗＋preflight 四桶扫面＋reconcile 双制容错＋check-ticket 六目（收口 bbe62093）＝W8＝PF-3 作废取代豁免臂＋PAIR_RE 空格形制＋metrics-gate 双制容错＋cspd 缺省根＋CT-8 消咬族＋§二十九 六目条款（收口 05527536）＝SKILL 两行随窗 bump（sop 1.0.6→1.0.7／orchestration 1.1.9→1.1.10）＝两 plugin.json 同源随 bump＝D-43 挂账清满义务兑现（皮总裁语「要升版本就把当前挂账任务都一起清掉」在册）；沿革：0.2.8→0.2.9＝DEP 装配窗 2026-12-10（皮总 08:2X 明示「开始装配」授权在册）＝七批增量合并升号＝T-RULE-CONTRACT-01（契约归架构＋契约件模板＋回锚三字段，收口 c35078e1）／T-PRODFE-01（产品书结构六目＝垂直切片＋双视角两节制，收口 ebaa06bf）／T-RULE-EXT-SKILL-01（外部 skill 拆段判定具名挂载治理，收口 11032891）／T-UXD-CRAFT-EXT-01（logo 技法卷首例收编入席，收口 9cdfef03）／T-RULE-W9-BATCH-01（W9 攒批条款打包＝取证三定扩展＋派工书路径内嵌＋修票开场读数行＋collab: 起头＋同席禁多实例唯一真源，收口 cdb06344）／T-SKILL-W9-CRAFT-02＋S1 补值笔（技法面试装槽值＋契约件模板落装＋16px 判据落值，收口 50d51c6f／6e877875）／T-RULE-D77-CLAUSE4（立规学说三句入规＝禁止条款实证准入＋不良行为描述不入规则文本，收口 e6b78a88）＝内容面真源＝.collab/2026-12-10-DEP-0.2.9-升级简介-v1.md（入链 a346651d＝本 note 只指不搬）＝SKILL 两行随窗 bump（sop 1.0.7→1.0.8／orchestration 1.1.10→1.1.11）＝两 plugin.json 同源随 bump＝D-43 挂账清满义务兑现（0.2.8 前置挂账已随 W9/D-77 清满＝留池目皆候下攒窗闸体窄票不构成本版前置）；沿革：0.2.9→0.2.10＝DEP 装配窗 2026-12-13（皮总 04:5x 明示「候补池条款目清掉之后再装，现在就是要新装一版」授权在册＝前置＝W10-BATCH-01 攒批收口 45b80c6e＝候补池条款目清零兑现 D-43 挂账清满义务）＝七批增量合并升号＝T-RULE-SEATCONC-01（席位活性哨兵族＝seat-liveness 两态闸＋dispatch-builder 三写臂＋runtime 附卷目，收口 31501fa2／eee3df9f）／T-RULE-SENTCHECK-01（呈拍前置机械闸＝sentcheck.py 四臂＋词表单源＋run-gates 挂载，收口 6e7e7b70）／T-RULE-SENTHARDEN-01（E 臂直接 BLOCK 档＋reconcile intake 配对臂＋时隙门，收口 7fce0e39）／T-RULE-DISPATCHLINK-01（开席当轮登记义务＋--stale 超时读数臂＋thresholds 30min，收口 97caff44）／T-RULE-CTXTOKEN-01（Prompt token 五处方入规＝dev-discipline 四目＋runtime R-10，收口 23a6a6fc）／台账卫生收口四段（intake 配对四枚闭＋租约孤儿 47 枚清零＋reconcile ②臂 cleared 语义对齐＋roster-sweep 两修＋僵尸席位六枚回收清偿，收口 62ce9b43／a3e836da／8361aa4f／a1daea85）／T-RULE-W10-BATCH-01（条款面攒批五目＝改名引用随动§三十三目10＋时间效力目11＋收口租约清算§二十八目4＋词表行级维护§三十二目12＋包更名注册面迁移 deploy-gate 目7，全链起草 8a1be347→收口 45b80c6e）＝内容面真源＝.collab/2026-12-13-DEP-0.2.10-升级简介-v1.md（入链 3951cf04＝本 note 只指不搬）＝SKILL 两行随窗 bump（sop 1.0.8→1.0.9／orchestration 1.1.11→1.1.12＝增量现跑据居简介版本随动段）＝两 plugin.json 同源随 bump＝视觉线冻结边界＝avatars 桶本版零置换（logo Q2 修复候选／头像三席重出未入本版＝皮总问责案型 D-89 勘正后登记级候选在册）"
+  },
+  "components": [
+    {
+      "component": "external-advisor-collab",
+      "repo": ".",
+      "roottag": "softdev",
+      "ref": "external-advisor-collab@v1.1.3",
+      "ref_kind": "tag",
+      "path": "agent-skills/external-advisor-collab",
+      "target": "skills/external-advisor-collab",
+      "note": "软开 bundle 首个装配组件（口径：分仓＝维护/分发维度，部署到 WorkBuddy＝把相关 skills 装配进专家团）。真源＝本仓 agent-skills/external-advisor-collab（同仓组件·repo=\".\" 解析为仓根）；装配产物＝仓外 -build 预览面＝派生产物非第二真源（纪律③产物不入库）。组件版本与 SKILL.md version 同源＝1.1.3；沿革：tag v1.0→v1.0.1（改名）→v1.1.0（技能升级＝十落点条款＋版本 bump＋锁版本 bump＋bundle 重装配）→v1.1.1（指针闭集整改·程序条款语义零动）→v1.1.2（治理层搬家后 ref/path 失步致装配 exit 3 的纠正·条款语义零动）→v1.1.3（装配净化＝包面非法指针自包含化＋交接判据改指装配包内 handoff-discipline §三·条款语义零动）。lead 讨论会兼任节「加载技能 external-advisor-collab」自此命中包内装配件（部署态自包含）；沿革：真源搬家＝公共技能族真源归主根公共账（裁决登记 2026-11-19-裁决登记-公共技能族真源归主根公共账-v1）＝本分支 agent-skills 摘跟踪，本行 repo 值随 J-4 采甲-1 改三级上溯主根工作区值，ref 旧 tag v1.1.3 零动＝共享对象库可解析＋指向点树内 agent-skills 在位（票级放行登记 rev-2 段取证在册）；沿革：解绑主根＝本行 repo 值三级上溯主根工作区值置换同仓值 \".\"（2026-11-20 皮总裁定链「独立 bundle 只走自己取源」＝独立仓 petercham/baigong-software-experts 成立＋tag 全册 16 枚补推后，J-4 采甲-1 三级上溯口径失去取源优势只剩脏面连坐＝16:34 裁决登记「三级上溯照旧」口径随本笔勘正废止；实测四组件锁 tag 独立仓可解析＝external-advisor-collab@v1.1.3→8418b3ac／claim-commitment-governance@v1.2.0→56f63da1／multi-collab@v4.11→d4292b31／object-audit@v0.9→d4292b31 与主根侧逐字同钉；ref/path/target 零动＝产物内容恒等，取源面＝本仓对象库＋tag 冻结态；公共技能族主根侧演进改经 issue 工单＋补钉 tag 显式交付＝16:30 issue 唯一通道裁定装配面执行形态）"
+    },
+    {
+      "component": "claim-commitment-governance",
+      "repo": ".",
+      "roottag": "softdev",
+      "ref": "claim-commitment-governance@v1.2.0",
+      "ref_kind": "tag",
+      "path": "agent-skills/claim-commitment-governance",
+      "target": "skills/claim-commitment-governance",
+      "note": "语义治理挂载组件：真源＝本仓 agent-skills/claim-commitment-governance（同仓组件·repo=\".\" 解析为仓根）；七件＝SKILL.md＋references 四件＋templates 两件（592 行世代）。target＝装配面 skills/claim-commitment-governance/＝部署态自包含（席位卡技能入口经重新装配后命中包内装配件）。ref 锁不可变 tag claim-commitment-governance@v1.2.0（纪律②③）：tag 创建＝施工段先行动作，指向含七件 592 世代终态与 SKILL.md frontmatter version 1.2.0 的提交；七件后续演进＝SKILL.md version bump＋重打 tag＋本行 ref 随更，命名惯例 <组件名>@vX.Y.Z（conventions.ref 段既有口径）。版本一致性归装配期（30-gates §5 明文：本包不消费版本号）。沿革：真源搬家＝公共技能族真源归主根公共账（裁决登记 2026-11-19-裁决登记-公共技能族真源归主根公共账-v1）＝本分支 agent-skills 摘跟踪，本行 repo 值随 J-4 采甲-1 改三级上溯主根工作区值，ref 旧 tag v1.2.0 零动＝共享对象库可解析＋指向点树内 agent-skills 在位（票级放行登记 rev-2 段取证在册）；沿革：解绑主根＝本行 repo 值三级上溯主根工作区值置换同仓值 \".\"（2026-11-20 皮总裁定链「独立 bundle 只走自己取源」＝独立仓 petercham/baigong-software-experts 成立＋tag 全册 16 枚补推后，J-4 采甲-1 三级上溯口径失去取源优势只剩脏面连坐＝16:34 裁决登记「三级上溯照旧」口径随本笔勘正废止；实测四组件锁 tag 独立仓可解析＝external-advisor-collab@v1.1.3→8418b3ac／claim-commitment-governance@v1.2.0→56f63da1／multi-collab@v4.11→d4292b31／object-audit@v0.9→d4292b31 与主根侧逐字同钉；ref/path/target 零动＝产物内容恒等，取源面＝本仓对象库＋tag 冻结态；公共技能族主根侧演进改经 issue 工单＋补钉 tag 显式交付＝16:30 issue 唯一通道裁定装配面执行形态）"
+    },
+    {
+      "component": "multi-collab",
+      "repo": ".",
+      "roottag": "softdev",
+      "ref": "multi-collab@v4.11",
+      "ref_kind": "tag",
+      "path": "agent-skills/multi-collab",
+      "target": "skills/multi-collab",
+      "note": "补装配线组件行（ITER-W4 账本瘦身装配改造票·裁决登记 2026-11-19-裁决登记-公共技能族真源归主根公共账-v1 射程六包内）：真源＝主根公共账 agent-skills/multi-collab（跨仓组件·repo 三级上溯主根工作区值随 J-4 采甲-1·E-3 当轮现跑复算落位）；ref 值置悬置标记串 PENDING-E1＝候 EXT-2026-11-19-W4 工单 R-2 主根侧组件 tag 发布后补钉（票级放行登记 rev-2 段 E-1 改判＝ref 补钉待办·先落笔后补钉形制沿票面自洽面）；装配面不跑＝DEP 装配票链射程；补钉沿革：ref 槽悬置标记置换实钉 tag multi-collab@v4.11（ITER-W5 装配执行 DEP0132 段①②·2026-11-20·W4 收口挂账 E-1 补钉兑现·随票级放行登记 2026-11-20-ITER-W5-票级放行登记-v1·本 note 史面旧标记串零置换沿存）；沿革：解绑主根＝本行 repo 值三级上溯主根工作区值置换同仓值 \".\"（2026-11-20 皮总裁定链「独立 bundle 只走自己取源」＝独立仓 petercham/baigong-software-experts 成立＋tag 全册 16 枚补推后，J-4 采甲-1 三级上溯口径失去取源优势只剩脏面连坐＝16:34 裁决登记「三级上溯照旧」口径随本笔勘正废止；实测四组件锁 tag 独立仓可解析＝external-advisor-collab@v1.1.3→8418b3ac／claim-commitment-governance@v1.2.0→56f63da1／multi-collab@v4.11→d4292b31／object-audit@v0.9→d4292b31 与主根侧逐字同钉；ref/path/target 零动＝产物内容恒等，取源面＝本仓对象库＋tag 冻结态；公共技能族主根侧演进改经 issue 工单＋补钉 tag 显式交付＝16:30 issue 唯一通道裁定装配面执行形态）"
+    },
+    {
+      "component": "object-audit",
+      "repo": ".",
+      "roottag": "softdev",
+      "ref": "object-audit@v0.9",
+      "ref_kind": "tag",
+      "path": "agent-skills/object-audit",
+      "target": "skills/object-audit",
+      "note": "补装配线组件行（ITER-W4 账本瘦身装配改造票·裁决登记 2026-11-19-裁决登记-公共技能族真源归主根公共账-v1 射程六包内）：真源＝主根公共账 agent-skills/object-audit（跨仓组件·repo 三级上溯主根工作区值随 J-4 采甲-1·E-3 当轮现跑复算落位）；ref 值置悬置标记串 PENDING-E1＝候 EXT-2026-11-19-W4 工单 R-2 主根侧组件 tag 发布后补钉（票级放行登记 rev-2 段 E-1 改判＝ref 补钉待办·先落笔后补钉形制沿票面自洽面）；装配面不跑＝DEP 装配票链射程；补钉沿革：ref 槽悬置标记置换实钉 tag object-audit@v0.9（ITER-W5 装配执行 DEP0132 段①②·2026-11-20·W4 收口挂账 E-1 补钉兑现·随票级放行登记 2026-11-20-ITER-W5-票级放行登记-v1·本 note 史面旧标记串零置换沿存）；沿革：解绑主根＝本行 repo 值三级上溯主根工作区值置换同仓值 \".\"（2026-11-20 皮总裁定链「独立 bundle 只走自己取源」＝独立仓 petercham/baigong-software-experts 成立＋tag 全册 16 枚补推后，J-4 采甲-1 三级上溯口径失去取源优势只剩脏面连坐＝16:34 裁决登记「三级上溯照旧」口径随本笔勘正废止；实测四组件锁 tag 独立仓可解析＝external-advisor-collab@v1.1.3→8418b3ac／claim-commitment-governance@v1.2.0→56f63da1／multi-collab@v4.11→d4292b31／object-audit@v0.9→d4292b31 与主根侧逐字同钉；ref/path/target 零动＝产物内容恒等，取源面＝本仓对象库＋tag 冻结态；公共技能族主根侧演进改经 issue 工单＋补钉 tag 显式交付＝16:30 issue 唯一通道裁定装配面执行形态）"
+    },
+    {
+      "component": "devkit-tools",
+      "material": "share",
+      "repo": ".",
+      "roottag": "softdev",
+      "ref": "devkit-tools@v0.1.4",
+      "ref_kind": "tag",
+      "path": "share",
+      "target": "tools",
+      "note": "共享料源组件行（share 料源口径·装配时自包含嵌入硬条款）：真源＝仓根 share 料源目录（18 件工具真源）；material=share 形态＝publish 装配步断言 path 首段必须 share（fail-closed 形态校验）；装配时整件复制进包内 tools 挂载位＝使用方包部署态自包含（官方模型同构＝装配期复制进包）；挂载后包内调用一律包内相对路径；挂载副本禁手工编辑＝改＝改料源重装配（纪律同源）。ref 锁不可变 tag devkit-tools v0.1.0（纪律②③·tag 打于含 share 18 件终态的落链笔·命名惯例拆写＝组件名与版本号分立）。专属族不在本组件（fuxi gates 断言体系专属留原包）。；v0.1.1＝0.1.38 冻结态（B16 族六笔＋BG-17＋T4 卫生修入 tag＝T1/T2 已按裁回退不入）；v0.1.2＝0.1.38→0.2.0 窗取源换代（PF-X 扩查臂＋T-S4 挂载自识＋T-R1 名录接线＝DEP0.2.0 窗在册）；v0.1.3＝T-RULEPAIR 料源增量换代（check-collab-buckets.py 配对判据段甲态 SEG 族＝扫描域三路＋判词四制＋链级归一＝票 e533dbbb 收口在册）＋同窗链上 preflight 面零动沿 v0.1.2 态＝tag@f00316e0 收口笔；v0.1.4＝tag@79764f5e＝share面增量恰一枚seat-token-ledger.py（285行29881e6a席位token账本扫描器T-TOKENLEDGER收口兑现）"
+    },
+    {
+      "component": "deep-research",
+      "repo": ".",
+      "roottag": "skills",
+      "ref": "deep-research@v1.0.2",
+      "ref_kind": "tag",
+      "path": "skills/deep-research",
+      "target": "skills/deep-research",
+      "note": "装配期补钉（DEP-LOCKPIN·D-28② 退路装配期锁钉入包）：deep-research 以同仓对象库不可变 tag 钉入 components＝ref 钉值具名 tag deep-research@v1.0.2（对象库解析＝730962e160bcf5b25f549c21f17c2c36848f4dfe commit 型）；只锁钉不触内容＝技能内容零拷贝、assembly_exclude 零动；取源＝对象库＋tag 冻结态（agent-skills/ 盘上面＝gitignore 装配预览面＝既有四枚组件同款先例）。沿革：前血脉组件行锁 tag deep-research@v1.0→v1.0.1（v1.3.3 跨仓行·repo ../<devkits-skills> 建钉）→v1.0.2（v0.1.2 换钉·README 版本账在册）；本行＝同仓对象库 tag 再钉＝P1 依赖一兑现。"
+    }
+  ],
+  "assembly_exclude": [
+    "README.md",
+    "docs/SWB-交接件v2.9-产品设计与架构设计-2026-11-03.md",
+    "skills/deep-research/README.md",
+    "skills/external-advisor-collab/references/90-changelog.md",
+    "tests/",
+    "docs/PRODUCT.md",
+    "docs/ARCHITECTURE.md",
+    "docs/adr/"
+  ],
+  "conventions": {
+    "repo": "相对 bundle 源仓根的并列目录路径（同仓组件取 \".\"＝仓根，由装配器解析）",
+    "roottag": "对齐 T2 门禁闭集（check-source-of-truth.py roottag∈{experts,skills,softdev}）",
+    "ref": "消费者锁版本＝纪律②③：一律锁不可变 tag 或 commit，不用 HEAD/分支名；tag 命名＝<组件名>@vX.Y.Z",
+    "target": "装配面 bundle 内相对路径（注册态 skills/<域>/·与 plugin.json skills[] 引用对齐）",
+    "output": "装配产物不入任何仓版本库＝纪律④；缺省输出＝与 bundle 源仓同级的「<bundle 源仓名>-build/<bundle 名>」预览面（不写绝对路径；预览面·部署先行纪律 deploy-gate.md §五：只入预览候人类真实验证，进部署面＝验证后独立指示；沿革：0.1.36→0.1.37＝ITER J／K＋PF-A／PF-D／PF-BE／PF-C／PF-H 七票增量合并升号（2026-11-23·DEP 装配窗统筹·皮总 16:09 明示「先继续完成 0.1.37 你认为适合合并一个版本的部分」授权＋分诊清单 v2（0bdb4a75）范围在册＝J＝hooks 插件根自包含／K＝锚门中立放行／A＝装配冒烟闸 smoke-assembly.py 新建／D＝check-ticket 按面类型选尺＋夹具 14→19／BE＝行为扩张必答目＋§十三立项目闸／C＝thin 模板影响面必答栏＝新栏首例实操＝PF-H 自用直证／H＝§十四＋§十五 六条款并卷＝席位投递纪律＋模态闸＋性质三分立＋R-6/7/8＝收口笔 071fd954／a731e045／PF-A收口／9917e594／8588aa6f（或0a079a35）／5d5afe07／2c8dd5b0 具名·纪律① bump·两 plugin.json 同源随 bump·R-1 销账＝发版即闭环随 071fd954））"
+  }
+}
